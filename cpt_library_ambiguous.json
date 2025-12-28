@@ -1,0 +1,1005 @@
+{
+  "request_category_intent": {
+    "variables": [
+      "request_category_intent",
+      "is_time_related",
+      "is_resource_related"
+    ],
+    "cardinality": [
+      3,
+      2,
+      2
+    ],
+    "values": [
+      [
+        0.05,
+        0.95,
+        0.04,
+        0.01
+      ],
+      [
+        0.05,
+        0.04,
+        0.95,
+        0.01
+      ],
+      [
+        0.9,
+        0.01,
+        0.01,
+        0.98
+      ]
+    ],
+    "state_names": {
+      "request_category_intent": [
+        "time_only",
+        "resource_only",
+        "time_and_resource"
+      ],
+      "is_time_related": [
+        "yes",
+        "no"
+      ],
+      "is_resource_related": [
+        "yes",
+        "no"
+      ]
+    }
+  },
+  "weather_conditions": {
+    "variables": [
+      "weather_conditions"
+    ],
+    "cardinality": [
+      3
+    ],
+    "values": [
+      [
+        0.7
+      ],
+      [
+        0.2
+      ],
+      [
+        0.1
+      ]
+    ],
+    "state_names": {
+      "weather_conditions": [
+        "clear",
+        "rain",
+        "storm"
+      ]
+    }
+  },
+  "vertiport_congestion": {
+    "variables": [
+      "vertiport_congestion",
+      "weather_conditions"
+    ],
+    "cardinality": [
+      3,
+      3
+    ],
+    "values": [
+      [
+        0.8,
+        0.4,
+        0.1
+      ],
+      [
+        0.15,
+        0.4,
+        0.3
+      ],
+      [
+        0.05,
+        0.2,
+        0.6
+      ]
+    ],
+    "state_names": {
+      "vertiport_congestion": [
+        "low",
+        "high",
+        "critical"
+      ],
+      "weather_conditions": [
+        "clear",
+        "rain",
+        "storm"
+      ]
+    }
+  },
+  "change_magnitude": {
+    "variables": [
+      "change_magnitude"
+    ],
+    "cardinality": [
+      3
+    ],
+    "values": [
+      [
+        0.5
+      ],
+      [
+        0.3
+      ],
+      [
+        0.2
+      ]
+    ],
+    "state_names": {
+      "change_magnitude": [
+        "minor",
+        "moderate",
+        "major"
+      ]
+    }
+  },
+  "operator_profile": {
+    "variables": [
+      "operator_profile"
+    ],
+    "cardinality": [
+      5
+    ],
+    "values": [
+      [
+        0.2
+      ],
+      [
+        0.2
+      ],
+      [
+        0.2
+      ],
+      [
+        0.2
+      ],
+      [
+        0.2
+      ]
+    ],
+    "state_names": {
+      "operator_profile": [
+        "operator_a",
+        "operator_b",
+        "operator_c",
+        "operator_d",
+        "operator_e"
+      ]
+    }
+  },
+  "resource_impact": {
+    "variables": [
+      "resource_impact"
+    ],
+    "cardinality": [
+      2
+    ],
+    "values": [
+      [
+        0.5
+      ],
+      [
+        0.5
+      ]
+    ],
+    "state_names": {
+      "resource_impact": [
+        "local_only",
+        "system_wide"
+      ]
+    }
+  },
+  "task_priority": {
+    "variables": [
+      "task_priority"
+    ],
+    "cardinality": [
+      3
+    ],
+    "values": [
+      [
+        0.1
+      ],
+      [
+        0.3
+      ],
+      [
+        0.6
+      ]
+    ],
+    "state_names": {
+      "task_priority": [
+        "emergency",
+        "vip_passenger",
+        "standard_cargo"
+      ]
+    }
+  },
+  "aircraft_status": {
+    "variables": [
+      "aircraft_status"
+    ],
+    "cardinality": [
+      3
+    ],
+    "values": [
+      [
+        0.8
+      ],
+      [
+        0.15
+      ],
+      [
+        0.05
+      ]
+    ],
+    "state_names": {
+      "aircraft_status": [
+        "optimal",
+        "maintenance_due",
+        "critical_fault"
+      ]
+    }
+  },
+  "urgency_level": {
+    "variables": [
+      "urgency_level",
+      "task_priority",
+      "aircraft_status"
+    ],
+    "cardinality": [
+      2,
+      3,
+      3
+    ],
+    "values": [
+      [
+        0.1,
+        0.05,
+        0.01,
+        0.3,
+        0.1,
+        0.05,
+        0.95,
+        0.8,
+        0.4
+      ],
+      [
+        0.9,
+        0.95,
+        0.99,
+        0.7,
+        0.9,
+        0.95,
+        0.05,
+        0.2,
+        0.6
+      ]
+    ],
+    "state_names": {
+      "urgency_level": [
+        "normal",
+        "critical"
+      ],
+      "task_priority": [
+        "emergency",
+        "vip_passenger",
+        "standard_cargo"
+      ],
+      "aircraft_status": [
+        "optimal",
+        "maintenance_due",
+        "critical_fault"
+      ]
+    }
+  },
+  "schedule_sensitivity": {
+    "variables": [
+      "schedule_sensitivity",
+      "vertiport_congestion",
+      "resource_impact"
+    ],
+    "cardinality": [
+      2,
+      3,
+      2
+    ],
+    "values": [
+      [
+        0.9,
+        0.7,
+        0.2,
+        0.1,
+        0.05,
+        0.02
+      ],
+      [
+        0.1,
+        0.3,
+        0.8,
+        0.9,
+        0.95,
+        0.98
+      ]
+    ],
+    "state_names": {
+      "schedule_sensitivity": [
+        "robust",
+        "fragile"
+      ],
+      "vertiport_congestion": [
+        "low",
+        "high",
+        "critical"
+      ],
+      "resource_impact": [
+        "local_only",
+        "system_wide"
+      ]
+    }
+  },
+  "user_stated_priority": {
+    "variables": [
+      "user_stated_priority"
+    ],
+    "cardinality": [
+      2
+    ],
+    "values": [
+      [
+        0.5
+      ],
+      [
+        0.5
+      ]
+    ],
+    "state_names": {
+      "user_stated_priority": [
+        "stability",
+        "task_completion"
+      ]
+    }
+  },
+  "accepts_collateral_delay": {
+    "variables": [
+      "accepts_collateral_delay"
+    ],
+    "cardinality": [
+      2
+    ],
+    "values": [
+      [
+        0.5
+      ],
+      [
+        0.5
+      ]
+    ],
+    "state_names": {
+      "accepts_collateral_delay": [
+        "yes",
+        "no"
+      ]
+    }
+  },
+  "user_stated_precedence_policy": {
+    "variables": [
+      "user_stated_precedence_policy"
+    ],
+    "cardinality": [
+      2
+    ],
+    "values": [
+      [
+        0.5
+      ],
+      [
+        0.5
+      ]
+    ],
+    "state_names": {
+      "user_stated_precedence_policy": [
+        "maintain_sequence",
+        "find_best_time"
+      ]
+    }
+  },
+  "scope_intent": {
+    "variables": [
+      "scope_intent",
+      "schedule_sensitivity",
+      "change_magnitude",
+      "operator_profile",
+      "user_stated_priority",
+      "accepts_collateral_delay",
+      "urgency_level"
+    ],
+    "cardinality": [
+      2,
+      2,
+      3,
+      5,
+      2,
+      2,
+      2
+    ],
+    "values": [
+      [
+        0.6,
+        0.3,
+        0.99,
+        0.7,
+        0.2,
+        0.01,
+        0.6,
+        0.3,
+        0.6,
+        0.3,
+        0.99,
+        0.7,
+        0.2,
+        0.01,
+        0.6,
+        0.3,
+        0.4,
+        0.1,
+        0.8,
+        0.5,
+        0.01,
+        0.01,
+        0.4,
+        0.1,
+        0.8,
+        0.5,
+        0.99,
+        0.9,
+        0.4,
+        0.1,
+        0.8,
+        0.5,
+        0.7,
+        0.01,
+        0.99,
+        0.4,
+        0.3,
+        0.01,
+        0.7,
+        0.01,
+        0.4,
+        0.1,
+        0.8,
+        0.5,
+        0.01,
+        0.01,
+        0.4,
+        0.1,
+        0.4,
+        0.1,
+        0.8,
+        0.5,
+        0.01,
+        0.01,
+        0.4,
+        0.1,
+        0.2,
+        0.01,
+        0.6,
+        0.3,
+        0.01,
+        0.01,
+        0.2,
+        0.01,
+        0.6,
+        0.3,
+        0.99,
+        0.7,
+        0.2,
+        0.01,
+        0.6,
+        0.3,
+        0.5,
+        0.01,
+        0.9,
+        0.2,
+        0.1,
+        0.01,
+        0.5,
+        0.01,
+        0.2,
+        0.01,
+        0.6,
+        0.3,
+        0.01,
+        0.01,
+        0.2,
+        0.01,
+        0.2,
+        0.01,
+        0.6,
+        0.3,
+        0.01,
+        0.01,
+        0.2,
+        0.01,
+        0.01,
+        0.01,
+        0.4,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.4,
+        0.1,
+        0.8,
+        0.5,
+        0.01,
+        0.01,
+        0.4,
+        0.1,
+        0.3,
+        0.01,
+        0.7,
+        0.01,
+        0.01,
+        0.01,
+        0.3,
+        0.01,
+        0.9,
+        0.6,
+        0.99,
+        0.99,
+        0.5,
+        0.2,
+        0.9,
+        0.6,
+        0.9,
+        0.6,
+        0.99,
+        0.99,
+        0.5,
+        0.2,
+        0.9,
+        0.6,
+        0.7,
+        0.4,
+        0.99,
+        0.8,
+        0.3,
+        0.01,
+        0.7,
+        0.4,
+        0.99,
+        0.8,
+        0.99,
+        0.99,
+        0.7,
+        0.4,
+        0.99,
+        0.8,
+        0.99,
+        0.3,
+        0.99,
+        0.7,
+        0.6,
+        0.01,
+        0.99,
+        0.3,
+        0.7,
+        0.4,
+        0.99,
+        0.8,
+        0.3,
+        0.01,
+        0.7,
+        0.4,
+        0.7,
+        0.4,
+        0.99,
+        0.8,
+        0.3,
+        0.01,
+        0.7,
+        0.4,
+        0.5,
+        0.2,
+        0.9,
+        0.6,
+        0.1,
+        0.01,
+        0.5,
+        0.2,
+        0.9,
+        0.6,
+        0.99,
+        0.99,
+        0.5,
+        0.2,
+        0.9,
+        0.6,
+        0.8,
+        0.1,
+        0.99,
+        0.5,
+        0.4,
+        0.01,
+        0.8,
+        0.1,
+        0.5,
+        0.2,
+        0.9,
+        0.6,
+        0.1,
+        0.01,
+        0.5,
+        0.2,
+        0.5,
+        0.2,
+        0.9,
+        0.6,
+        0.1,
+        0.01,
+        0.5,
+        0.2,
+        0.3,
+        0.01,
+        0.7,
+        0.4,
+        0.01,
+        0.01,
+        0.3,
+        0.01,
+        0.7,
+        0.4,
+        0.99,
+        0.8,
+        0.3,
+        0.01,
+        0.7,
+        0.4,
+        0.6,
+        0.01,
+        0.99,
+        0.3,
+        0.2,
+        0.01,
+        0.6,
+        0.01
+      ],
+      [
+        0.4,
+        0.7,
+        0.01,
+        0.3,
+        0.8,
+        0.99,
+        0.4,
+        0.7,
+        0.4,
+        0.7,
+        0.01,
+        0.3,
+        0.8,
+        0.99,
+        0.4,
+        0.7,
+        0.6,
+        0.9,
+        0.2,
+        0.5,
+        0.99,
+        0.99,
+        0.6,
+        0.9,
+        0.2,
+        0.5,
+        0.01,
+        0.1,
+        0.6,
+        0.9,
+        0.2,
+        0.5,
+        0.3,
+        0.99,
+        0.01,
+        0.6,
+        0.7,
+        0.99,
+        0.3,
+        0.99,
+        0.6,
+        0.9,
+        0.2,
+        0.5,
+        0.99,
+        0.99,
+        0.6,
+        0.9,
+        0.6,
+        0.9,
+        0.2,
+        0.5,
+        0.99,
+        0.99,
+        0.6,
+        0.9,
+        0.8,
+        0.99,
+        0.4,
+        0.7,
+        0.99,
+        0.99,
+        0.8,
+        0.99,
+        0.4,
+        0.7,
+        0.01,
+        0.3,
+        0.8,
+        0.99,
+        0.4,
+        0.7,
+        0.5,
+        0.99,
+        0.1,
+        0.8,
+        0.9,
+        0.99,
+        0.5,
+        0.99,
+        0.8,
+        0.99,
+        0.4,
+        0.7,
+        0.99,
+        0.99,
+        0.8,
+        0.99,
+        0.8,
+        0.99,
+        0.4,
+        0.7,
+        0.99,
+        0.99,
+        0.8,
+        0.99,
+        0.99,
+        0.99,
+        0.6,
+        0.9,
+        0.99,
+        0.99,
+        0.99,
+        0.99,
+        0.6,
+        0.9,
+        0.2,
+        0.5,
+        0.99,
+        0.99,
+        0.6,
+        0.9,
+        0.7,
+        0.99,
+        0.3,
+        0.99,
+        0.99,
+        0.99,
+        0.7,
+        0.99,
+        0.1,
+        0.4,
+        0.01,
+        0.01,
+        0.5,
+        0.8,
+        0.1,
+        0.4,
+        0.1,
+        0.4,
+        0.01,
+        0.01,
+        0.5,
+        0.8,
+        0.1,
+        0.4,
+        0.3,
+        0.6,
+        0.01,
+        0.2,
+        0.7,
+        0.99,
+        0.3,
+        0.6,
+        0.01,
+        0.2,
+        0.01,
+        0.01,
+        0.3,
+        0.6,
+        0.01,
+        0.2,
+        0.01,
+        0.7,
+        0.01,
+        0.3,
+        0.4,
+        0.99,
+        0.01,
+        0.7,
+        0.3,
+        0.6,
+        0.01,
+        0.2,
+        0.7,
+        0.99,
+        0.3,
+        0.6,
+        0.3,
+        0.6,
+        0.01,
+        0.2,
+        0.7,
+        0.99,
+        0.3,
+        0.6,
+        0.5,
+        0.8,
+        0.1,
+        0.4,
+        0.9,
+        0.99,
+        0.5,
+        0.8,
+        0.1,
+        0.4,
+        0.01,
+        0.01,
+        0.5,
+        0.8,
+        0.1,
+        0.4,
+        0.2,
+        0.9,
+        0.01,
+        0.5,
+        0.6,
+        0.99,
+        0.2,
+        0.9,
+        0.5,
+        0.8,
+        0.1,
+        0.4,
+        0.9,
+        0.99,
+        0.5,
+        0.8,
+        0.5,
+        0.8,
+        0.1,
+        0.4,
+        0.9,
+        0.99,
+        0.5,
+        0.8,
+        0.7,
+        0.99,
+        0.3,
+        0.6,
+        0.99,
+        0.99,
+        0.7,
+        0.99,
+        0.3,
+        0.6,
+        0.01,
+        0.2,
+        0.7,
+        0.99,
+        0.3,
+        0.6,
+        0.4,
+        0.99,
+        0.01,
+        0.7,
+        0.8,
+        0.99,
+        0.4,
+        0.99
+      ]
+    ],
+    "state_names": {
+      "scope_intent": [
+        "local_impact",
+        "global_optimization"
+      ],
+      "schedule_sensitivity": [
+        "robust",
+        "fragile"
+      ],
+      "change_magnitude": [
+        "minor",
+        "moderate",
+        "major"
+      ],
+      "operator_profile": [
+        "operator_a",
+        "operator_b",
+        "operator_c",
+        "operator_d",
+        "operator_e"
+      ],
+      "user_stated_priority": [
+        "stability",
+        "task_completion"
+      ],
+      "accepts_collateral_delay": [
+        "yes",
+        "no"
+      ],
+      "urgency_level": [
+        "normal",
+        "critical"
+      ]
+    }
+  },
+  "precedence_intent": {
+    "variables": [
+      "precedence_intent",
+      "schedule_sensitivity",
+      "urgency_level",
+      "user_stated_precedence_policy"
+    ],
+    "cardinality": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "values": [
+      [
+        0.8,
+        0.2,
+        0.9,
+        0.3,
+        0.95,
+        0.1,
+        0.98,
+        0.05
+      ],
+      [
+        0.2,
+        0.8,
+        0.1,
+        0.7,
+        0.05,
+        0.9,
+        0.02,
+        0.95
+      ]
+    ],
+    "state_names": {
+      "precedence_intent": [
+        "keep_precedence",
+        "relax_precedence"
+      ],
+      "schedule_sensitivity": [
+        "robust",
+        "fragile"
+      ],
+      "urgency_level": [
+        "normal",
+        "critical"
+      ],
+      "user_stated_precedence_policy": [
+        "maintain_sequence",
+        "find_best_time"
+      ]
+    }
+  }
+}

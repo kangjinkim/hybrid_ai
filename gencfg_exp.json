@@ -1,0 +1,22 @@
+{
+    "amount_quarter": 5,
+    "duration_max": 5,
+    "high_bound": 5,
+    "ids": [
+        "INQR3O"
+    ],
+    "igs": {
+        "INQR3O": {
+            "ig_id": "ig00"
+        }
+    },
+    "inst_count_max": 1,
+    "inst_dir": "instances_exp",
+    "inst_id": "exp_run",
+    "low_bound": 2,
+    "num_of_insts": 1,
+    "resource_quarter": 2,
+    "resource_type_count": 4,
+    "task_max_count": 20,
+    "timeout": 60
+}

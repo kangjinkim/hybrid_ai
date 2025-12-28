@@ -1,0 +1,2018 @@
+{
+    "amount_quarter": 5,
+    "duration_max": 5,
+    "high_bound": 5,
+    "ids": [
+        "Q7Q7D5",
+        "Y7WX5Y",
+        "AN83BS",
+        "0622MH",
+        "K5TMNY",
+        "6M4D5U",
+        "0XFM8L",
+        "3AI3S7",
+        "UZFTM2",
+        "CZ5NGX",
+        "ZFXPB8",
+        "2NVCQF",
+        "034GIO",
+        "4HDCVN",
+        "JDEFPP",
+        "YGKWTH",
+        "V9PMDF",
+        "KVWHSV",
+        "OQSQ3I",
+        "OR6FU5",
+        "EFP1IW",
+        "YAMYTS",
+        "0DA2Z0",
+        "B0MM96",
+        "Y3XAIL",
+        "YGEOWA",
+        "T9STXY",
+        "JDV5CG",
+        "W2EZG7",
+        "ZQSFPH",
+        "5HB1YC",
+        "32JPTH",
+        "SKNRZ2",
+        "0MROZD",
+        "3EEZRW",
+        "EZLPTQ",
+        "WCLN4M",
+        "ZWJT6C",
+        "3UGMAW",
+        "BO68H2",
+        "EIG32A",
+        "7V1YM1",
+        "A5V3RR",
+        "A3M874",
+        "Z40TB7",
+        "5TXY22",
+        "OSSOPU",
+        "NWAPC4",
+        "5TSGTX",
+        "HBLTPN",
+        "4C0FPX",
+        "5O6W12",
+        "D5I1QG",
+        "VFDNWZ",
+        "TONK97",
+        "327FVE",
+        "AVABU3",
+        "1C3C9L",
+        "4MZMIJ",
+        "TUMVZL",
+        "LFFW7X",
+        "TH8IJB",
+        "O2L6ZL",
+        "4AJU6K",
+        "2NX7HP",
+        "DD4H9F",
+        "BDKROB",
+        "0UL6KU",
+        "367RMK",
+        "OXC9JD",
+        "YJI1O8",
+        "8YOE1I",
+        "D0N2S1",
+        "APVRHQ",
+        "EH9OX5",
+        "YNPLBW",
+        "F64V3T",
+        "MNVLFG",
+        "EL8MRF",
+        "6EWNNP",
+        "QN0BVX",
+        "00J3KO",
+        "0PBI51",
+        "VFERFL",
+        "WXS9KG",
+        "UIJSDL",
+        "GIKJMX",
+        "RA8HU0",
+        "NPXPM0",
+        "IX8GJN",
+        "CRUYOM",
+        "0YPDYH",
+        "OSAFXZ",
+        "2DRCMW",
+        "JC9TJR",
+        "8ZPRWY",
+        "WXOPG7",
+        "0X5815",
+        "XD0QCU",
+        "MSVQNU",
+        "1RGUND",
+        "7ZX0IX",
+        "ZR7E74",
+        "MFB9UZ",
+        "FZ7B7J",
+        "1H44VI",
+        "8B5CLV",
+        "FKWFNT",
+        "ULQ7D5",
+        "O98MFH",
+        "V40MTB",
+        "ZS55CK",
+        "C76B3Y",
+        "2SYHHG",
+        "J4FXYC",
+        "ZN4CBC",
+        "4MUE5L",
+        "M0DX44",
+        "WOBBHO",
+        "5JRWHE",
+        "QUFKXT",
+        "MXDMM0",
+        "8Y46FU",
+        "ML2QUB",
+        "LLOODG",
+        "S2YIKJ",
+        "3ROD94",
+        "MO2PNY",
+        "R4ZIOV",
+        "RPHAND",
+        "ONVM9P",
+        "D8ZNOJ",
+        "YGTMAY",
+        "ES9P6S",
+        "BX3HGN",
+        "NH27DO",
+        "HLURHJ",
+        "P1QUEK",
+        "KRHN08",
+        "AK7346",
+        "FYPP2O",
+        "PH78VO",
+        "IKI59G",
+        "2EZGPF",
+        "VY1FAR",
+        "EUTEJU",
+        "I01L1F",
+        "R5N128",
+        "UTUFJI",
+        "3LGBSZ",
+        "AXSHNM",
+        "K9HV2B",
+        "KRKVI3",
+        "TAIVZ2",
+        "MP6ELN",
+        "1V6NCN",
+        "2KJPBH",
+        "M0DCOR",
+        "FDGVQT",
+        "0M0YYF",
+        "QGA0O1",
+        "XZC9VB",
+        "HR7VTP",
+        "N6NADQ",
+        "96RZG1",
+        "FJ49IM",
+        "7WUGC1",
+        "6OJA9L",
+        "SSOWBS",
+        "B37INF",
+        "OTBOVS",
+        "C3HJRA",
+        "XS3BZC",
+        "TZ3JIF",
+        "2VQ08B",
+        "XZIZMZ",
+        "KQY6AH",
+        "XTLZZ4",
+        "1M31P0",
+        "YS6UNU",
+        "J6SWU8",
+        "WNUT7P",
+        "JCDWEV",
+        "WQNJSG",
+        "TMILAG",
+        "4VT45K",
+        "LERR4O",
+        "RRKHK9",
+        "66HPNK",
+        "HEG91O",
+        "M47HJR",
+        "FFKMOC",
+        "SU0JFO",
+        "REJPFS",
+        "C7APJL",
+        "NGGWHT",
+        "ZTZW4X",
+        "YRQ57V",
+        "TWHFCE",
+        "BNJRZ7",
+        "XIERCO",
+        "SQ03FQ",
+        "5ZIMIE",
+        "ITR22E",
+        "573KEM",
+        "ZBVW0Q",
+        "B8VLVG",
+        "25BCHL",
+        "KD9IP4",
+        "LC0J0G",
+        "KS72OT",
+        "JP6O2C",
+        "K7W0EB",
+        "R2LMGN",
+        "SSJ3TI",
+        "RYJLV6",
+        "MUXU3W",
+        "QXBEO6",
+        "N77ZAE",
+        "573OD9",
+        "OVOEE5",
+        "FCNUYE",
+        "5SJXQN",
+        "F4PC35",
+        "A72WQN",
+        "4M55KN",
+        "31QNE2",
+        "MMCOZ6",
+        "68QLWA",
+        "14CFFL",
+        "N3CBVH",
+        "0HLA43",
+        "I3SQ1R",
+        "OGHXVG",
+        "27YIL0",
+        "P9S1OE",
+        "QCFTUS",
+        "M73WN6",
+        "NB6Q60",
+        "UWV4WQ",
+        "N53R17",
+        "EQ6AWX",
+        "60VYST",
+        "LO0G41",
+        "4J6LXP",
+        "VCX8DZ",
+        "NGAF0E",
+        "EMEVP2",
+        "SEU10X",
+        "QJBTTY",
+        "PGJCT9",
+        "X6RZVM",
+        "UCJEKO",
+        "DSHCED",
+        "OYQ3JR",
+        "7XX3J6",
+        "GM6GJ1",
+        "O40DM2",
+        "JMQQJT",
+        "QSN3N0",
+        "RB4NIN",
+        "KWDIEZ",
+        "QKCOVV",
+        "DAYNPF",
+        "8TRHDT",
+        "GV2589",
+        "N2EKGG",
+        "WHQCCQ",
+        "LIFONJ",
+        "V03V1D",
+        "5HN2O6",
+        "3A71PJ",
+        "B82Q7V",
+        "Q9JZ6E",
+        "9EO13I",
+        "7T24G8",
+        "9YCUEP",
+        "XSPFPM",
+        "CNZ7J7",
+        "94Y7DZ",
+        "KD1899",
+        "W8JF5N",
+        "9H8K6W",
+        "6DVSGW",
+        "Y2KFW5",
+        "2KQX2R",
+        "L5UE67",
+        "KG1OOK",
+        "0VDRT2",
+        "65S8GI",
+        "X8J30N",
+        "B8XK1V",
+        "9KNZL2",
+        "I5A5JR",
+        "J2T0X3",
+        "MQYJ66",
+        "OQNC8S",
+        "G96GFJ",
+        "GEM1I1",
+        "FYQEI4",
+        "WBJG3C",
+        "D37572",
+        "2WJM1I",
+        "5NDTH9",
+        "RMZ6PE",
+        "JCHJ1H",
+        "NSPFNF",
+        "LPRR7C",
+        "WKZCJL",
+        "FGLYVT",
+        "QTYQME",
+        "L2M4G2",
+        "V35ZHR",
+        "W61D0D",
+        "3LPPRK",
+        "EV7AQ0",
+        "OW1Z7W",
+        "YRJ0K7",
+        "AS9CHV",
+        "WUZAHC",
+        "A3ZKPA",
+        "7NRLSH",
+        "LJX41C",
+        "3XDFAX",
+        "4DXY6Y",
+        "COQ2WS",
+        "6KF4ZS",
+        "XQH8NF",
+        "2CXUCU",
+        "XM4BJ8",
+        "CCWEMC",
+        "FMK1US",
+        "F4Y6CT",
+        "UZUW07",
+        "5H3KG1",
+        "YB61PE",
+        "LZ4ZYT",
+        "YAEY3A",
+        "7UKLHO",
+        "BLC3B0",
+        "AET96S",
+        "V8TUDF",
+        "G9POHV",
+        "PO81GU",
+        "QQVPLK",
+        "OVIE91",
+        "BSZSZZ",
+        "W5WOD5",
+        "GFH1GF",
+        "QN0BON",
+        "UYNGFW",
+        "LERWL7",
+        "0VLYWJ",
+        "92PZQY",
+        "HUX3PS",
+        "KEET8R",
+        "LKLA5G",
+        "YH2ROT",
+        "KV4J9Q",
+        "7MEUIO",
+        "YF5TI2",
+        "LZN3YB",
+        "81XNOX",
+        "HNRHOZ",
+        "O4EJBC",
+        "QU42CL",
+        "RARFVJ",
+        "ID78OA",
+        "1SRQEJ",
+        "BWUZKO",
+        "P0MV5I",
+        "1DUISC",
+        "O5QYDZ",
+        "MJVF0T",
+        "YK19ZX",
+        "0Z7DGK",
+        "LLRKTO",
+        "ETR9Y3",
+        "L8TK61",
+        "HZMF68",
+        "YIS0YG",
+        "YHXDFW",
+        "ERL3AT",
+        "VA5LXA",
+        "F5FMTS",
+        "IX5VNW",
+        "0CMAA0",
+        "Q2BW26",
+        "256JVP",
+        "M48Y25",
+        "P5Q5J4",
+        "EQ2LAX",
+        "4E5S0X",
+        "ID7UB6",
+        "A3VRZD",
+        "Z5XFIZ",
+        "C1M6NM",
+        "FK9CZQ",
+        "A130FO",
+        "MNKSH5",
+        "RJEL1A",
+        "M9MWAS",
+        "JD1201",
+        "FPBOMX",
+        "SRT9TJ",
+        "Y3TYDY",
+        "Q0R70M",
+        "DXHHO6",
+        "AA6W2X",
+        "J462G2",
+        "8FPZZN",
+        "MASTVF",
+        "LWDYAA",
+        "RXU5I6",
+        "O9K3E8",
+        "0JZ1FM",
+        "B8MSEH",
+        "J2GUJ2",
+        "FH2A6G",
+        "P7N3QD",
+        "LJIMB6",
+        "O7XIRU",
+        "PWB7FD",
+        "NQAZKE",
+        "1EENVB",
+        "ADSVEZ",
+        "99SKEX",
+        "6PHWGW",
+        "E9XHN7",
+        "TBB4DS",
+        "W9XPWO",
+        "7G5UJR",
+        "BTGLKJ",
+        "YIDFE8",
+        "D7E06P",
+        "MIX5YV",
+        "N5NTQY",
+        "Y5PR33",
+        "NXQSS6",
+        "O3CPUD",
+        "OQQF8C",
+        "AA17CY",
+        "SNOZ25",
+        "F6UD2Q",
+        "996YNW",
+        "4ANELZ",
+        "VZQCQ7",
+        "29DQ9R",
+        "KKKS5J",
+        "MDDWBD",
+        "8BHKGQ",
+        "C84X49",
+        "P7R0XI",
+        "48GUF2",
+        "TFNURR",
+        "H8WBL4",
+        "G41G32",
+        "TWVR9E",
+        "7LGEO9",
+        "D3MQWJ",
+        "N1ZGRA",
+        "ZJP7XU",
+        "419KUT",
+        "0X20CM",
+        "35JT9F",
+        "FR57EU",
+        "3PKJZF",
+        "Y7C23P",
+        "2RACIE",
+        "YHP45W",
+        "YXV6VM",
+        "XVQW6V",
+        "SI2O1K",
+        "W2F9CM",
+        "F6BJHR",
+        "0VR79P",
+        "Q3XYB8",
+        "7RGZNJ",
+        "S01VJI",
+        "JIZGKH",
+        "WBO1U8",
+        "J48Q6O",
+        "HEPGQ7",
+        "8946R2",
+        "SE55B1",
+        "TWZ4B5",
+        "ZEZRNN",
+        "AGCOW0",
+        "6Q1UDA",
+        "SDW3C0",
+        "NTW4BZ",
+        "3W93QR",
+        "66UVRL",
+        "1PHUM0",
+        "9I7KEQ",
+        "CSHS45",
+        "LXA1GJ",
+        "TMXDI7",
+        "8K17MR",
+        "N5XTHZ"
+    ],
+    "igs": {
+        "00J3KO": {
+            "ig_id": "ig00"
+        },
+        "034GIO": {
+            "ig_id": "ig00"
+        },
+        "0622MH": {
+            "ig_id": "ig00"
+        },
+        "0CMAA0": {
+            "ig_id": "ig00"
+        },
+        "0DA2Z0": {
+            "ig_id": "ig00"
+        },
+        "0HLA43": {
+            "ig_id": "ig00"
+        },
+        "0JZ1FM": {
+            "ig_id": "ig00"
+        },
+        "0M0YYF": {
+            "ig_id": "ig00"
+        },
+        "0MROZD": {
+            "ig_id": "ig00"
+        },
+        "0PBI51": {
+            "ig_id": "ig00"
+        },
+        "0UL6KU": {
+            "ig_id": "ig00"
+        },
+        "0VDRT2": {
+            "ig_id": "ig00"
+        },
+        "0VLYWJ": {
+            "ig_id": "ig00"
+        },
+        "0VR79P": {
+            "ig_id": "ig00"
+        },
+        "0X20CM": {
+            "ig_id": "ig00"
+        },
+        "0X5815": {
+            "ig_id": "ig00"
+        },
+        "0XFM8L": {
+            "ig_id": "ig00"
+        },
+        "0YPDYH": {
+            "ig_id": "ig00"
+        },
+        "0Z7DGK": {
+            "ig_id": "ig00"
+        },
+        "14CFFL": {
+            "ig_id": "ig00"
+        },
+        "1C3C9L": {
+            "ig_id": "ig00"
+        },
+        "1DUISC": {
+            "ig_id": "ig00"
+        },
+        "1EENVB": {
+            "ig_id": "ig00"
+        },
+        "1H44VI": {
+            "ig_id": "ig00"
+        },
+        "1M31P0": {
+            "ig_id": "ig00"
+        },
+        "1PHUM0": {
+            "ig_id": "ig00"
+        },
+        "1RGUND": {
+            "ig_id": "ig00"
+        },
+        "1SRQEJ": {
+            "ig_id": "ig00"
+        },
+        "1V6NCN": {
+            "ig_id": "ig00"
+        },
+        "256JVP": {
+            "ig_id": "ig00"
+        },
+        "25BCHL": {
+            "ig_id": "ig00"
+        },
+        "27YIL0": {
+            "ig_id": "ig00"
+        },
+        "29DQ9R": {
+            "ig_id": "ig00"
+        },
+        "2CXUCU": {
+            "ig_id": "ig00"
+        },
+        "2DRCMW": {
+            "ig_id": "ig00"
+        },
+        "2EZGPF": {
+            "ig_id": "ig00"
+        },
+        "2KJPBH": {
+            "ig_id": "ig00"
+        },
+        "2KQX2R": {
+            "ig_id": "ig00"
+        },
+        "2NVCQF": {
+            "ig_id": "ig00"
+        },
+        "2NX7HP": {
+            "ig_id": "ig00"
+        },
+        "2RACIE": {
+            "ig_id": "ig00"
+        },
+        "2SYHHG": {
+            "ig_id": "ig00"
+        },
+        "2VQ08B": {
+            "ig_id": "ig00"
+        },
+        "2WJM1I": {
+            "ig_id": "ig00"
+        },
+        "31QNE2": {
+            "ig_id": "ig00"
+        },
+        "327FVE": {
+            "ig_id": "ig00"
+        },
+        "32JPTH": {
+            "ig_id": "ig00"
+        },
+        "35JT9F": {
+            "ig_id": "ig00"
+        },
+        "367RMK": {
+            "ig_id": "ig00"
+        },
+        "3A71PJ": {
+            "ig_id": "ig00"
+        },
+        "3AI3S7": {
+            "ig_id": "ig00"
+        },
+        "3EEZRW": {
+            "ig_id": "ig00"
+        },
+        "3LGBSZ": {
+            "ig_id": "ig00"
+        },
+        "3LPPRK": {
+            "ig_id": "ig00"
+        },
+        "3PKJZF": {
+            "ig_id": "ig00"
+        },
+        "3ROD94": {
+            "ig_id": "ig00"
+        },
+        "3UGMAW": {
+            "ig_id": "ig00"
+        },
+        "3W93QR": {
+            "ig_id": "ig00"
+        },
+        "3XDFAX": {
+            "ig_id": "ig00"
+        },
+        "419KUT": {
+            "ig_id": "ig00"
+        },
+        "48GUF2": {
+            "ig_id": "ig00"
+        },
+        "4AJU6K": {
+            "ig_id": "ig00"
+        },
+        "4ANELZ": {
+            "ig_id": "ig00"
+        },
+        "4C0FPX": {
+            "ig_id": "ig00"
+        },
+        "4DXY6Y": {
+            "ig_id": "ig00"
+        },
+        "4E5S0X": {
+            "ig_id": "ig00"
+        },
+        "4HDCVN": {
+            "ig_id": "ig00"
+        },
+        "4J6LXP": {
+            "ig_id": "ig00"
+        },
+        "4M55KN": {
+            "ig_id": "ig00"
+        },
+        "4MUE5L": {
+            "ig_id": "ig00"
+        },
+        "4MZMIJ": {
+            "ig_id": "ig00"
+        },
+        "4VT45K": {
+            "ig_id": "ig00"
+        },
+        "573KEM": {
+            "ig_id": "ig00"
+        },
+        "573OD9": {
+            "ig_id": "ig00"
+        },
+        "5H3KG1": {
+            "ig_id": "ig00"
+        },
+        "5HB1YC": {
+            "ig_id": "ig00"
+        },
+        "5HN2O6": {
+            "ig_id": "ig00"
+        },
+        "5JRWHE": {
+            "ig_id": "ig00"
+        },
+        "5NDTH9": {
+            "ig_id": "ig00"
+        },
+        "5O6W12": {
+            "ig_id": "ig00"
+        },
+        "5SJXQN": {
+            "ig_id": "ig00"
+        },
+        "5TSGTX": {
+            "ig_id": "ig00"
+        },
+        "5TXY22": {
+            "ig_id": "ig00"
+        },
+        "5ZIMIE": {
+            "ig_id": "ig00"
+        },
+        "60VYST": {
+            "ig_id": "ig00"
+        },
+        "65S8GI": {
+            "ig_id": "ig00"
+        },
+        "66HPNK": {
+            "ig_id": "ig00"
+        },
+        "66UVRL": {
+            "ig_id": "ig00"
+        },
+        "68QLWA": {
+            "ig_id": "ig00"
+        },
+        "6DVSGW": {
+            "ig_id": "ig00"
+        },
+        "6EWNNP": {
+            "ig_id": "ig00"
+        },
+        "6KF4ZS": {
+            "ig_id": "ig00"
+        },
+        "6M4D5U": {
+            "ig_id": "ig00"
+        },
+        "6OJA9L": {
+            "ig_id": "ig00"
+        },
+        "6PHWGW": {
+            "ig_id": "ig00"
+        },
+        "6Q1UDA": {
+            "ig_id": "ig00"
+        },
+        "7G5UJR": {
+            "ig_id": "ig00"
+        },
+        "7LGEO9": {
+            "ig_id": "ig00"
+        },
+        "7MEUIO": {
+            "ig_id": "ig00"
+        },
+        "7NRLSH": {
+            "ig_id": "ig00"
+        },
+        "7RGZNJ": {
+            "ig_id": "ig00"
+        },
+        "7T24G8": {
+            "ig_id": "ig00"
+        },
+        "7UKLHO": {
+            "ig_id": "ig00"
+        },
+        "7V1YM1": {
+            "ig_id": "ig00"
+        },
+        "7WUGC1": {
+            "ig_id": "ig00"
+        },
+        "7XX3J6": {
+            "ig_id": "ig00"
+        },
+        "7ZX0IX": {
+            "ig_id": "ig00"
+        },
+        "81XNOX": {
+            "ig_id": "ig00"
+        },
+        "8946R2": {
+            "ig_id": "ig00"
+        },
+        "8B5CLV": {
+            "ig_id": "ig00"
+        },
+        "8BHKGQ": {
+            "ig_id": "ig00"
+        },
+        "8FPZZN": {
+            "ig_id": "ig00"
+        },
+        "8K17MR": {
+            "ig_id": "ig00"
+        },
+        "8TRHDT": {
+            "ig_id": "ig00"
+        },
+        "8Y46FU": {
+            "ig_id": "ig00"
+        },
+        "8YOE1I": {
+            "ig_id": "ig00"
+        },
+        "8ZPRWY": {
+            "ig_id": "ig00"
+        },
+        "92PZQY": {
+            "ig_id": "ig00"
+        },
+        "94Y7DZ": {
+            "ig_id": "ig00"
+        },
+        "96RZG1": {
+            "ig_id": "ig00"
+        },
+        "996YNW": {
+            "ig_id": "ig00"
+        },
+        "99SKEX": {
+            "ig_id": "ig00"
+        },
+        "9EO13I": {
+            "ig_id": "ig00"
+        },
+        "9H8K6W": {
+            "ig_id": "ig00"
+        },
+        "9I7KEQ": {
+            "ig_id": "ig00"
+        },
+        "9KNZL2": {
+            "ig_id": "ig00"
+        },
+        "9YCUEP": {
+            "ig_id": "ig00"
+        },
+        "A130FO": {
+            "ig_id": "ig00"
+        },
+        "A3M874": {
+            "ig_id": "ig00"
+        },
+        "A3VRZD": {
+            "ig_id": "ig00"
+        },
+        "A3ZKPA": {
+            "ig_id": "ig00"
+        },
+        "A5V3RR": {
+            "ig_id": "ig00"
+        },
+        "A72WQN": {
+            "ig_id": "ig00"
+        },
+        "AA17CY": {
+            "ig_id": "ig00"
+        },
+        "AA6W2X": {
+            "ig_id": "ig00"
+        },
+        "ADSVEZ": {
+            "ig_id": "ig00"
+        },
+        "AET96S": {
+            "ig_id": "ig00"
+        },
+        "AGCOW0": {
+            "ig_id": "ig00"
+        },
+        "AK7346": {
+            "ig_id": "ig00"
+        },
+        "AN83BS": {
+            "ig_id": "ig00"
+        },
+        "APVRHQ": {
+            "ig_id": "ig00"
+        },
+        "AS9CHV": {
+            "ig_id": "ig00"
+        },
+        "AVABU3": {
+            "ig_id": "ig00"
+        },
+        "AXSHNM": {
+            "ig_id": "ig00"
+        },
+        "B0MM96": {
+            "ig_id": "ig00"
+        },
+        "B37INF": {
+            "ig_id": "ig00"
+        },
+        "B82Q7V": {
+            "ig_id": "ig00"
+        },
+        "B8MSEH": {
+            "ig_id": "ig00"
+        },
+        "B8VLVG": {
+            "ig_id": "ig00"
+        },
+        "B8XK1V": {
+            "ig_id": "ig00"
+        },
+        "BDKROB": {
+            "ig_id": "ig00"
+        },
+        "BLC3B0": {
+            "ig_id": "ig00"
+        },
+        "BNJRZ7": {
+            "ig_id": "ig00"
+        },
+        "BO68H2": {
+            "ig_id": "ig00"
+        },
+        "BSZSZZ": {
+            "ig_id": "ig00"
+        },
+        "BTGLKJ": {
+            "ig_id": "ig00"
+        },
+        "BWUZKO": {
+            "ig_id": "ig00"
+        },
+        "BX3HGN": {
+            "ig_id": "ig00"
+        },
+        "C1M6NM": {
+            "ig_id": "ig00"
+        },
+        "C3HJRA": {
+            "ig_id": "ig00"
+        },
+        "C76B3Y": {
+            "ig_id": "ig00"
+        },
+        "C7APJL": {
+            "ig_id": "ig00"
+        },
+        "C84X49": {
+            "ig_id": "ig00"
+        },
+        "CCWEMC": {
+            "ig_id": "ig00"
+        },
+        "CNZ7J7": {
+            "ig_id": "ig00"
+        },
+        "COQ2WS": {
+            "ig_id": "ig00"
+        },
+        "CRUYOM": {
+            "ig_id": "ig00"
+        },
+        "CSHS45": {
+            "ig_id": "ig00"
+        },
+        "CZ5NGX": {
+            "ig_id": "ig00"
+        },
+        "D0N2S1": {
+            "ig_id": "ig00"
+        },
+        "D37572": {
+            "ig_id": "ig00"
+        },
+        "D3MQWJ": {
+            "ig_id": "ig00"
+        },
+        "D5I1QG": {
+            "ig_id": "ig00"
+        },
+        "D7E06P": {
+            "ig_id": "ig00"
+        },
+        "D8ZNOJ": {
+            "ig_id": "ig00"
+        },
+        "DAYNPF": {
+            "ig_id": "ig00"
+        },
+        "DD4H9F": {
+            "ig_id": "ig00"
+        },
+        "DSHCED": {
+            "ig_id": "ig00"
+        },
+        "DXHHO6": {
+            "ig_id": "ig00"
+        },
+        "E9XHN7": {
+            "ig_id": "ig00"
+        },
+        "EFP1IW": {
+            "ig_id": "ig00"
+        },
+        "EH9OX5": {
+            "ig_id": "ig00"
+        },
+        "EIG32A": {
+            "ig_id": "ig00"
+        },
+        "EL8MRF": {
+            "ig_id": "ig00"
+        },
+        "EMEVP2": {
+            "ig_id": "ig00"
+        },
+        "EQ2LAX": {
+            "ig_id": "ig00"
+        },
+        "EQ6AWX": {
+            "ig_id": "ig00"
+        },
+        "ERL3AT": {
+            "ig_id": "ig00"
+        },
+        "ES9P6S": {
+            "ig_id": "ig00"
+        },
+        "ETR9Y3": {
+            "ig_id": "ig00"
+        },
+        "EUTEJU": {
+            "ig_id": "ig00"
+        },
+        "EV7AQ0": {
+            "ig_id": "ig00"
+        },
+        "EZLPTQ": {
+            "ig_id": "ig00"
+        },
+        "F4PC35": {
+            "ig_id": "ig00"
+        },
+        "F4Y6CT": {
+            "ig_id": "ig00"
+        },
+        "F5FMTS": {
+            "ig_id": "ig00"
+        },
+        "F64V3T": {
+            "ig_id": "ig00"
+        },
+        "F6BJHR": {
+            "ig_id": "ig00"
+        },
+        "F6UD2Q": {
+            "ig_id": "ig00"
+        },
+        "FCNUYE": {
+            "ig_id": "ig00"
+        },
+        "FDGVQT": {
+            "ig_id": "ig00"
+        },
+        "FFKMOC": {
+            "ig_id": "ig00"
+        },
+        "FGLYVT": {
+            "ig_id": "ig00"
+        },
+        "FH2A6G": {
+            "ig_id": "ig00"
+        },
+        "FJ49IM": {
+            "ig_id": "ig00"
+        },
+        "FK9CZQ": {
+            "ig_id": "ig00"
+        },
+        "FKWFNT": {
+            "ig_id": "ig00"
+        },
+        "FMK1US": {
+            "ig_id": "ig00"
+        },
+        "FPBOMX": {
+            "ig_id": "ig00"
+        },
+        "FR57EU": {
+            "ig_id": "ig00"
+        },
+        "FYPP2O": {
+            "ig_id": "ig00"
+        },
+        "FYQEI4": {
+            "ig_id": "ig00"
+        },
+        "FZ7B7J": {
+            "ig_id": "ig00"
+        },
+        "G41G32": {
+            "ig_id": "ig00"
+        },
+        "G96GFJ": {
+            "ig_id": "ig00"
+        },
+        "G9POHV": {
+            "ig_id": "ig00"
+        },
+        "GEM1I1": {
+            "ig_id": "ig00"
+        },
+        "GFH1GF": {
+            "ig_id": "ig00"
+        },
+        "GIKJMX": {
+            "ig_id": "ig00"
+        },
+        "GM6GJ1": {
+            "ig_id": "ig00"
+        },
+        "GV2589": {
+            "ig_id": "ig00"
+        },
+        "H8WBL4": {
+            "ig_id": "ig00"
+        },
+        "HBLTPN": {
+            "ig_id": "ig00"
+        },
+        "HEG91O": {
+            "ig_id": "ig00"
+        },
+        "HEPGQ7": {
+            "ig_id": "ig00"
+        },
+        "HLURHJ": {
+            "ig_id": "ig00"
+        },
+        "HNRHOZ": {
+            "ig_id": "ig00"
+        },
+        "HR7VTP": {
+            "ig_id": "ig00"
+        },
+        "HUX3PS": {
+            "ig_id": "ig00"
+        },
+        "HZMF68": {
+            "ig_id": "ig00"
+        },
+        "I01L1F": {
+            "ig_id": "ig00"
+        },
+        "I3SQ1R": {
+            "ig_id": "ig00"
+        },
+        "I5A5JR": {
+            "ig_id": "ig00"
+        },
+        "ID78OA": {
+            "ig_id": "ig00"
+        },
+        "ID7UB6": {
+            "ig_id": "ig00"
+        },
+        "IKI59G": {
+            "ig_id": "ig00"
+        },
+        "ITR22E": {
+            "ig_id": "ig00"
+        },
+        "IX5VNW": {
+            "ig_id": "ig00"
+        },
+        "IX8GJN": {
+            "ig_id": "ig00"
+        },
+        "J2GUJ2": {
+            "ig_id": "ig00"
+        },
+        "J2T0X3": {
+            "ig_id": "ig00"
+        },
+        "J462G2": {
+            "ig_id": "ig00"
+        },
+        "J48Q6O": {
+            "ig_id": "ig00"
+        },
+        "J4FXYC": {
+            "ig_id": "ig00"
+        },
+        "J6SWU8": {
+            "ig_id": "ig00"
+        },
+        "JC9TJR": {
+            "ig_id": "ig00"
+        },
+        "JCDWEV": {
+            "ig_id": "ig00"
+        },
+        "JCHJ1H": {
+            "ig_id": "ig00"
+        },
+        "JD1201": {
+            "ig_id": "ig00"
+        },
+        "JDEFPP": {
+            "ig_id": "ig00"
+        },
+        "JDV5CG": {
+            "ig_id": "ig00"
+        },
+        "JIZGKH": {
+            "ig_id": "ig00"
+        },
+        "JMQQJT": {
+            "ig_id": "ig00"
+        },
+        "JP6O2C": {
+            "ig_id": "ig00"
+        },
+        "K5TMNY": {
+            "ig_id": "ig00"
+        },
+        "K7W0EB": {
+            "ig_id": "ig00"
+        },
+        "K9HV2B": {
+            "ig_id": "ig00"
+        },
+        "KD1899": {
+            "ig_id": "ig00"
+        },
+        "KD9IP4": {
+            "ig_id": "ig00"
+        },
+        "KEET8R": {
+            "ig_id": "ig00"
+        },
+        "KG1OOK": {
+            "ig_id": "ig00"
+        },
+        "KKKS5J": {
+            "ig_id": "ig00"
+        },
+        "KQY6AH": {
+            "ig_id": "ig00"
+        },
+        "KRHN08": {
+            "ig_id": "ig00"
+        },
+        "KRKVI3": {
+            "ig_id": "ig00"
+        },
+        "KS72OT": {
+            "ig_id": "ig00"
+        },
+        "KV4J9Q": {
+            "ig_id": "ig00"
+        },
+        "KVWHSV": {
+            "ig_id": "ig00"
+        },
+        "KWDIEZ": {
+            "ig_id": "ig00"
+        },
+        "L2M4G2": {
+            "ig_id": "ig00"
+        },
+        "L5UE67": {
+            "ig_id": "ig00"
+        },
+        "L8TK61": {
+            "ig_id": "ig00"
+        },
+        "LC0J0G": {
+            "ig_id": "ig00"
+        },
+        "LERR4O": {
+            "ig_id": "ig00"
+        },
+        "LERWL7": {
+            "ig_id": "ig00"
+        },
+        "LFFW7X": {
+            "ig_id": "ig00"
+        },
+        "LIFONJ": {
+            "ig_id": "ig00"
+        },
+        "LJIMB6": {
+            "ig_id": "ig00"
+        },
+        "LJX41C": {
+            "ig_id": "ig00"
+        },
+        "LKLA5G": {
+            "ig_id": "ig00"
+        },
+        "LLOODG": {
+            "ig_id": "ig00"
+        },
+        "LLRKTO": {
+            "ig_id": "ig00"
+        },
+        "LO0G41": {
+            "ig_id": "ig00"
+        },
+        "LPRR7C": {
+            "ig_id": "ig00"
+        },
+        "LWDYAA": {
+            "ig_id": "ig00"
+        },
+        "LXA1GJ": {
+            "ig_id": "ig00"
+        },
+        "LZ4ZYT": {
+            "ig_id": "ig00"
+        },
+        "LZN3YB": {
+            "ig_id": "ig00"
+        },
+        "M0DCOR": {
+            "ig_id": "ig00"
+        },
+        "M0DX44": {
+            "ig_id": "ig00"
+        },
+        "M47HJR": {
+            "ig_id": "ig00"
+        },
+        "M48Y25": {
+            "ig_id": "ig00"
+        },
+        "M73WN6": {
+            "ig_id": "ig00"
+        },
+        "M9MWAS": {
+            "ig_id": "ig00"
+        },
+        "MASTVF": {
+            "ig_id": "ig00"
+        },
+        "MDDWBD": {
+            "ig_id": "ig00"
+        },
+        "MFB9UZ": {
+            "ig_id": "ig00"
+        },
+        "MIX5YV": {
+            "ig_id": "ig00"
+        },
+        "MJVF0T": {
+            "ig_id": "ig00"
+        },
+        "ML2QUB": {
+            "ig_id": "ig00"
+        },
+        "MMCOZ6": {
+            "ig_id": "ig00"
+        },
+        "MNKSH5": {
+            "ig_id": "ig00"
+        },
+        "MNVLFG": {
+            "ig_id": "ig00"
+        },
+        "MO2PNY": {
+            "ig_id": "ig00"
+        },
+        "MP6ELN": {
+            "ig_id": "ig00"
+        },
+        "MQYJ66": {
+            "ig_id": "ig00"
+        },
+        "MSVQNU": {
+            "ig_id": "ig00"
+        },
+        "MUXU3W": {
+            "ig_id": "ig00"
+        },
+        "MXDMM0": {
+            "ig_id": "ig00"
+        },
+        "N1ZGRA": {
+            "ig_id": "ig00"
+        },
+        "N2EKGG": {
+            "ig_id": "ig00"
+        },
+        "N3CBVH": {
+            "ig_id": "ig00"
+        },
+        "N53R17": {
+            "ig_id": "ig00"
+        },
+        "N5NTQY": {
+            "ig_id": "ig00"
+        },
+        "N5XTHZ": {
+            "ig_id": "ig00"
+        },
+        "N6NADQ": {
+            "ig_id": "ig00"
+        },
+        "N77ZAE": {
+            "ig_id": "ig00"
+        },
+        "NB6Q60": {
+            "ig_id": "ig00"
+        },
+        "NGAF0E": {
+            "ig_id": "ig00"
+        },
+        "NGGWHT": {
+            "ig_id": "ig00"
+        },
+        "NH27DO": {
+            "ig_id": "ig00"
+        },
+        "NPXPM0": {
+            "ig_id": "ig00"
+        },
+        "NQAZKE": {
+            "ig_id": "ig00"
+        },
+        "NSPFNF": {
+            "ig_id": "ig00"
+        },
+        "NTW4BZ": {
+            "ig_id": "ig00"
+        },
+        "NWAPC4": {
+            "ig_id": "ig00"
+        },
+        "NXQSS6": {
+            "ig_id": "ig00"
+        },
+        "O2L6ZL": {
+            "ig_id": "ig00"
+        },
+        "O3CPUD": {
+            "ig_id": "ig00"
+        },
+        "O40DM2": {
+            "ig_id": "ig00"
+        },
+        "O4EJBC": {
+            "ig_id": "ig00"
+        },
+        "O5QYDZ": {
+            "ig_id": "ig00"
+        },
+        "O7XIRU": {
+            "ig_id": "ig00"
+        },
+        "O98MFH": {
+            "ig_id": "ig00"
+        },
+        "O9K3E8": {
+            "ig_id": "ig00"
+        },
+        "OGHXVG": {
+            "ig_id": "ig00"
+        },
+        "ONVM9P": {
+            "ig_id": "ig00"
+        },
+        "OQNC8S": {
+            "ig_id": "ig00"
+        },
+        "OQQF8C": {
+            "ig_id": "ig00"
+        },
+        "OQSQ3I": {
+            "ig_id": "ig00"
+        },
+        "OR6FU5": {
+            "ig_id": "ig00"
+        },
+        "OSAFXZ": {
+            "ig_id": "ig00"
+        },
+        "OSSOPU": {
+            "ig_id": "ig00"
+        },
+        "OTBOVS": {
+            "ig_id": "ig00"
+        },
+        "OVIE91": {
+            "ig_id": "ig00"
+        },
+        "OVOEE5": {
+            "ig_id": "ig00"
+        },
+        "OW1Z7W": {
+            "ig_id": "ig00"
+        },
+        "OXC9JD": {
+            "ig_id": "ig00"
+        },
+        "OYQ3JR": {
+            "ig_id": "ig00"
+        },
+        "P0MV5I": {
+            "ig_id": "ig00"
+        },
+        "P1QUEK": {
+            "ig_id": "ig00"
+        },
+        "P5Q5J4": {
+            "ig_id": "ig00"
+        },
+        "P7N3QD": {
+            "ig_id": "ig00"
+        },
+        "P7R0XI": {
+            "ig_id": "ig00"
+        },
+        "P9S1OE": {
+            "ig_id": "ig00"
+        },
+        "PGJCT9": {
+            "ig_id": "ig00"
+        },
+        "PH78VO": {
+            "ig_id": "ig00"
+        },
+        "PO81GU": {
+            "ig_id": "ig00"
+        },
+        "PWB7FD": {
+            "ig_id": "ig00"
+        },
+        "Q0R70M": {
+            "ig_id": "ig00"
+        },
+        "Q2BW26": {
+            "ig_id": "ig00"
+        },
+        "Q3XYB8": {
+            "ig_id": "ig00"
+        },
+        "Q7Q7D5": {
+            "ig_id": "ig00"
+        },
+        "Q9JZ6E": {
+            "ig_id": "ig00"
+        },
+        "QCFTUS": {
+            "ig_id": "ig00"
+        },
+        "QGA0O1": {
+            "ig_id": "ig00"
+        },
+        "QJBTTY": {
+            "ig_id": "ig00"
+        },
+        "QKCOVV": {
+            "ig_id": "ig00"
+        },
+        "QN0BON": {
+            "ig_id": "ig00"
+        },
+        "QN0BVX": {
+            "ig_id": "ig00"
+        },
+        "QQVPLK": {
+            "ig_id": "ig00"
+        },
+        "QSN3N0": {
+            "ig_id": "ig00"
+        },
+        "QTYQME": {
+            "ig_id": "ig00"
+        },
+        "QU42CL": {
+            "ig_id": "ig00"
+        },
+        "QUFKXT": {
+            "ig_id": "ig00"
+        },
+        "QXBEO6": {
+            "ig_id": "ig00"
+        },
+        "R2LMGN": {
+            "ig_id": "ig00"
+        },
+        "R4ZIOV": {
+            "ig_id": "ig00"
+        },
+        "R5N128": {
+            "ig_id": "ig00"
+        },
+        "RA8HU0": {
+            "ig_id": "ig00"
+        },
+        "RARFVJ": {
+            "ig_id": "ig00"
+        },
+        "RB4NIN": {
+            "ig_id": "ig00"
+        },
+        "REJPFS": {
+            "ig_id": "ig00"
+        },
+        "RJEL1A": {
+            "ig_id": "ig00"
+        },
+        "RMZ6PE": {
+            "ig_id": "ig00"
+        },
+        "RPHAND": {
+            "ig_id": "ig00"
+        },
+        "RRKHK9": {
+            "ig_id": "ig00"
+        },
+        "RXU5I6": {
+            "ig_id": "ig00"
+        },
+        "RYJLV6": {
+            "ig_id": "ig00"
+        },
+        "S01VJI": {
+            "ig_id": "ig00"
+        },
+        "S2YIKJ": {
+            "ig_id": "ig00"
+        },
+        "SDW3C0": {
+            "ig_id": "ig00"
+        },
+        "SE55B1": {
+            "ig_id": "ig00"
+        },
+        "SEU10X": {
+            "ig_id": "ig00"
+        },
+        "SI2O1K": {
+            "ig_id": "ig00"
+        },
+        "SKNRZ2": {
+            "ig_id": "ig00"
+        },
+        "SNOZ25": {
+            "ig_id": "ig00"
+        },
+        "SQ03FQ": {
+            "ig_id": "ig00"
+        },
+        "SRT9TJ": {
+            "ig_id": "ig00"
+        },
+        "SSJ3TI": {
+            "ig_id": "ig00"
+        },
+        "SSOWBS": {
+            "ig_id": "ig00"
+        },
+        "SU0JFO": {
+            "ig_id": "ig00"
+        },
+        "T9STXY": {
+            "ig_id": "ig00"
+        },
+        "TAIVZ2": {
+            "ig_id": "ig00"
+        },
+        "TBB4DS": {
+            "ig_id": "ig00"
+        },
+        "TFNURR": {
+            "ig_id": "ig00"
+        },
+        "TH8IJB": {
+            "ig_id": "ig00"
+        },
+        "TMILAG": {
+            "ig_id": "ig00"
+        },
+        "TMXDI7": {
+            "ig_id": "ig00"
+        },
+        "TONK97": {
+            "ig_id": "ig00"
+        },
+        "TUMVZL": {
+            "ig_id": "ig00"
+        },
+        "TWHFCE": {
+            "ig_id": "ig00"
+        },
+        "TWVR9E": {
+            "ig_id": "ig00"
+        },
+        "TWZ4B5": {
+            "ig_id": "ig00"
+        },
+        "TZ3JIF": {
+            "ig_id": "ig00"
+        },
+        "UCJEKO": {
+            "ig_id": "ig00"
+        },
+        "UIJSDL": {
+            "ig_id": "ig00"
+        },
+        "ULQ7D5": {
+            "ig_id": "ig00"
+        },
+        "UTUFJI": {
+            "ig_id": "ig00"
+        },
+        "UWV4WQ": {
+            "ig_id": "ig00"
+        },
+        "UYNGFW": {
+            "ig_id": "ig00"
+        },
+        "UZFTM2": {
+            "ig_id": "ig00"
+        },
+        "UZUW07": {
+            "ig_id": "ig00"
+        },
+        "V03V1D": {
+            "ig_id": "ig00"
+        },
+        "V35ZHR": {
+            "ig_id": "ig00"
+        },
+        "V40MTB": {
+            "ig_id": "ig00"
+        },
+        "V8TUDF": {
+            "ig_id": "ig00"
+        },
+        "V9PMDF": {
+            "ig_id": "ig00"
+        },
+        "VA5LXA": {
+            "ig_id": "ig00"
+        },
+        "VCX8DZ": {
+            "ig_id": "ig00"
+        },
+        "VFDNWZ": {
+            "ig_id": "ig00"
+        },
+        "VFERFL": {
+            "ig_id": "ig00"
+        },
+        "VY1FAR": {
+            "ig_id": "ig00"
+        },
+        "VZQCQ7": {
+            "ig_id": "ig00"
+        },
+        "W2EZG7": {
+            "ig_id": "ig00"
+        },
+        "W2F9CM": {
+            "ig_id": "ig00"
+        },
+        "W5WOD5": {
+            "ig_id": "ig00"
+        },
+        "W61D0D": {
+            "ig_id": "ig00"
+        },
+        "W8JF5N": {
+            "ig_id": "ig00"
+        },
+        "W9XPWO": {
+            "ig_id": "ig00"
+        },
+        "WBJG3C": {
+            "ig_id": "ig00"
+        },
+        "WBO1U8": {
+            "ig_id": "ig00"
+        },
+        "WCLN4M": {
+            "ig_id": "ig00"
+        },
+        "WHQCCQ": {
+            "ig_id": "ig00"
+        },
+        "WKZCJL": {
+            "ig_id": "ig00"
+        },
+        "WNUT7P": {
+            "ig_id": "ig00"
+        },
+        "WOBBHO": {
+            "ig_id": "ig00"
+        },
+        "WQNJSG": {
+            "ig_id": "ig00"
+        },
+        "WUZAHC": {
+            "ig_id": "ig00"
+        },
+        "WXOPG7": {
+            "ig_id": "ig00"
+        },
+        "WXS9KG": {
+            "ig_id": "ig00"
+        },
+        "X6RZVM": {
+            "ig_id": "ig00"
+        },
+        "X8J30N": {
+            "ig_id": "ig00"
+        },
+        "XD0QCU": {
+            "ig_id": "ig00"
+        },
+        "XIERCO": {
+            "ig_id": "ig00"
+        },
+        "XM4BJ8": {
+            "ig_id": "ig00"
+        },
+        "XQH8NF": {
+            "ig_id": "ig00"
+        },
+        "XS3BZC": {
+            "ig_id": "ig00"
+        },
+        "XSPFPM": {
+            "ig_id": "ig00"
+        },
+        "XTLZZ4": {
+            "ig_id": "ig00"
+        },
+        "XVQW6V": {
+            "ig_id": "ig00"
+        },
+        "XZC9VB": {
+            "ig_id": "ig00"
+        },
+        "XZIZMZ": {
+            "ig_id": "ig00"
+        },
+        "Y2KFW5": {
+            "ig_id": "ig00"
+        },
+        "Y3TYDY": {
+            "ig_id": "ig00"
+        },
+        "Y3XAIL": {
+            "ig_id": "ig00"
+        },
+        "Y5PR33": {
+            "ig_id": "ig00"
+        },
+        "Y7C23P": {
+            "ig_id": "ig00"
+        },
+        "Y7WX5Y": {
+            "ig_id": "ig00"
+        },
+        "YAEY3A": {
+            "ig_id": "ig00"
+        },
+        "YAMYTS": {
+            "ig_id": "ig00"
+        },
+        "YB61PE": {
+            "ig_id": "ig00"
+        },
+        "YF5TI2": {
+            "ig_id": "ig00"
+        },
+        "YGEOWA": {
+            "ig_id": "ig00"
+        },
+        "YGKWTH": {
+            "ig_id": "ig00"
+        },
+        "YGTMAY": {
+            "ig_id": "ig00"
+        },
+        "YH2ROT": {
+            "ig_id": "ig00"
+        },
+        "YHP45W": {
+            "ig_id": "ig00"
+        },
+        "YHXDFW": {
+            "ig_id": "ig00"
+        },
+        "YIDFE8": {
+            "ig_id": "ig00"
+        },
+        "YIS0YG": {
+            "ig_id": "ig00"
+        },
+        "YJI1O8": {
+            "ig_id": "ig00"
+        },
+        "YK19ZX": {
+            "ig_id": "ig00"
+        },
+        "YNPLBW": {
+            "ig_id": "ig00"
+        },
+        "YRJ0K7": {
+            "ig_id": "ig00"
+        },
+        "YRQ57V": {
+            "ig_id": "ig00"
+        },
+        "YS6UNU": {
+            "ig_id": "ig00"
+        },
+        "YXV6VM": {
+            "ig_id": "ig00"
+        },
+        "Z40TB7": {
+            "ig_id": "ig00"
+        },
+        "Z5XFIZ": {
+            "ig_id": "ig00"
+        },
+        "ZBVW0Q": {
+            "ig_id": "ig00"
+        },
+        "ZEZRNN": {
+            "ig_id": "ig00"
+        },
+        "ZFXPB8": {
+            "ig_id": "ig00"
+        },
+        "ZJP7XU": {
+            "ig_id": "ig00"
+        },
+        "ZN4CBC": {
+            "ig_id": "ig00"
+        },
+        "ZQSFPH": {
+            "ig_id": "ig00"
+        },
+        "ZR7E74": {
+            "ig_id": "ig00"
+        },
+        "ZS55CK": {
+            "ig_id": "ig00"
+        },
+        "ZTZW4X": {
+            "ig_id": "ig00"
+        },
+        "ZWJT6C": {
+            "ig_id": "ig00"
+        }
+    },
+    "inst_count_max": 1,
+    "inst_dir": "instances",
+    "inst_id": "xg8pekm9",
+    "low_bound": 2,
+    "num_of_insts": 500,
+    "resource_quarter": 2,
+    "resource_type_count": 4,
+    "task_max_count": 20,
+    "timeout": 60
+}

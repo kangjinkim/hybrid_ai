@@ -1,0 +1,50 @@
+{
+  "is_time_related": {
+    "question_text": "Is your request primarily about changing *when* a task happens (e.g., its start date, end date, or duration)?",
+    "responses": {
+      "1": "yes",
+      "2": "no",
+      "3": "i'm_not_sure"
+    }
+  },
+  "is_resource_related": {
+    "question_text": "Is your request primarily about changing the *resources* assigned to a task (e.g., personnel, equipment, or budget)?",
+    "responses": {
+      "1": "yes",
+      "2": "no",
+      "3": "i'm_not_sure"
+    }
+  },
+  "user_stated_priority": {
+    "question_text": "For this specific request, is overall schedule stability more important than this task's completion time?",
+    "responses": {
+      "1": "stability",
+      "2": "task_completion",
+      "3": "i'm_not_sure"
+    }
+  },
+  "accepts_collateral_delay": {
+    "question_text": "Is it acceptable to delay non-critical tasks to accommodate this change?",
+    "responses": {
+      "1": "yes",
+      "2": "no",
+      "3": "i'm_not_sure"
+    }
+  },
+  "user_stated_precedence_policy": {
+    "question_text": "For this change, is it more important to maintain the original task sequence or to find the best possible time for this specific task?",
+    "responses": {
+      "1": "maintain_sequence",
+      "2": "find_best_time",
+      "3": "i'm_not_sure"
+    }
+  },
+  "resource_impact": {
+    "question_text": "To accommodate your request, the system might need to adjust this task's resources. Would such an adjustment have a 'local only' impact (affecting just this task) or a 'system-wide' impact (affecting other tasks that need the same resources)?",
+    "responses": {
+      "1": "local_only",
+      "2": "system_wide",
+      "3": "i'm_not_sure"
+    }
+  }
+}

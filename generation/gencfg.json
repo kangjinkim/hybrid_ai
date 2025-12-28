@@ -1,0 +1,38 @@
+{
+    "amount_quarter": 5,
+    "duration_max": 5,
+    "high_bound": 5,
+    "ids": [
+        "ICB2M3",
+        "OO1GB4",
+        "2GUXXR",
+        "CGOVBL",
+        "A8GBUZ"
+    ],
+    "igs": {
+        "2GUXXR": {
+            "ig_id": "ig00"
+        },
+        "A8GBUZ": {
+            "ig_id": "ig00"
+        },
+        "CGOVBL": {
+            "ig_id": "ig00"
+        },
+        "ICB2M3": {
+            "ig_id": "ig00"
+        },
+        "OO1GB4": {
+            "ig_id": "ig00"
+        }
+    },
+    "inst_count_max": 200,
+    "inst_dir": "instances",
+    "inst_id": "g6c02w3f",
+    "low_bound": 2,
+    "num_of_insts": 50,
+    "resource_quarter": 2,
+    "resource_type_count": 4,
+    "task_max_count": 20,
+    "timeout": 600
+}

@@ -1,0 +1,182 @@
+[
+    {
+        "id": "SC_001",
+        "operator": "operator_a",
+        "weather": "clear",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_002",
+        "operator": "operator_a",
+        "weather": "clear",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_003",
+        "operator": "operator_a",
+        "weather": "rain",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_004",
+        "operator": "operator_a",
+        "weather": "rain",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_005",
+        "operator": "operator_a",
+        "weather": "storm",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_006",
+        "operator": "operator_a",
+        "weather": "storm",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_007",
+        "operator": "operator_b",
+        "weather": "clear",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_008",
+        "operator": "operator_b",
+        "weather": "clear",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_009",
+        "operator": "operator_b",
+        "weather": "rain",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_010",
+        "operator": "operator_b",
+        "weather": "rain",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_011",
+        "operator": "operator_b",
+        "weather": "storm",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_012",
+        "operator": "operator_b",
+        "weather": "storm",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_013",
+        "operator": "operator_c",
+        "weather": "clear",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_014",
+        "operator": "operator_c",
+        "weather": "clear",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_015",
+        "operator": "operator_c",
+        "weather": "rain",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_016",
+        "operator": "operator_c",
+        "weather": "rain",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_017",
+        "operator": "operator_c",
+        "weather": "storm",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_018",
+        "operator": "operator_c",
+        "weather": "storm",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_019",
+        "operator": "operator_d",
+        "weather": "clear",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_020",
+        "operator": "operator_d",
+        "weather": "clear",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_021",
+        "operator": "operator_d",
+        "weather": "rain",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_022",
+        "operator": "operator_d",
+        "weather": "rain",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_023",
+        "operator": "operator_d",
+        "weather": "storm",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_024",
+        "operator": "operator_d",
+        "weather": "storm",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_025",
+        "operator": "operator_e",
+        "weather": "clear",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_026",
+        "operator": "operator_e",
+        "weather": "clear",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_027",
+        "operator": "operator_e",
+        "weather": "rain",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_028",
+        "operator": "operator_e",
+        "weather": "rain",
+        "status": "critical_fault"
+    },
+    {
+        "id": "SC_029",
+        "operator": "operator_e",
+        "weather": "storm",
+        "status": "optimal"
+    },
+    {
+        "id": "SC_030",
+        "operator": "operator_e",
+        "weather": "storm",
+        "status": "critical_fault"
+    }
+]

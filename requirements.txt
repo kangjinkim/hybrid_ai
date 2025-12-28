@@ -1,0 +1,7 @@
+clingo
+pulp
+pgmpy
+pandas
+numpy
+matplotlib
+colorama

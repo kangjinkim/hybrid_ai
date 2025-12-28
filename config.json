@@ -1,0 +1,32 @@
+{
+  "request_options": {
+  "1": ["time_change", "A request to change task timing."],
+  "2": ["resource_change", "A request to change resource allocation."],
+  "3": ["general_modification", "A vague request that needs clarification."]
+  },
+  "disambiguation_parameters": {
+    "max_iterations": 2,
+    "confidence_threshold": 0.85
+  },
+  "file_paths": {
+  "cpt_library": "cpt_library_ambiguous.json",
+  "question_library": "question_library.json",
+  "asp_programs": {
+    "nodes": "knowledge_base_nodes.lp",
+    "stage1": "stage1_classify_request.lp",
+    "stage2": "stage2_determine_details.lp"
+    }
+  },
+  "initial_evidence": {
+    "request": {
+      "task_priority": "vip_passenger"
+    },
+    "environment": {
+      "vertiport_congestion": "high"
+    },
+    "history": {
+      "operator_profile": "operator_b"
+    }
+  }
+}
+
